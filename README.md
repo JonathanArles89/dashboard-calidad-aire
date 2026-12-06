@@ -8,7 +8,7 @@ La aplicación utiliza el conjunto de datos oficiales **Calidad del Aire en Colo
 
 ## Acceso al Dashboard y Vista Previa
 
-* **Aplicación publicada en Streamlit Community Cloud:** https://...
+* **Aplicación publicada en Streamlit Community Cloud:** https://dashboard-calidad-aire-ar4pykebcqbwenyxb6syjk.streamlit.app/
 
 ![Vista general del dashboard interactivo](docs/captura_dashboard.png)
 
